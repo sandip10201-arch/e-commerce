@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LUXE — Premium Fashion & Lifestyle</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement">
+    Free shipping on orders over <span>$150</span> &nbsp;·&nbsp; Use code <span>LUXE20</span> for 20% off your first order
+  </div>
+
+  <!-- ══ HEADER ══ -->
+  <header id="site-header">
+    <nav>
+      <a href="index.html" class="nav-logo">
+        <span class="brand">LUXE</span>
+        <span class="tagline">Curated Collection</span>
+      </a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="product.html">New Arrivals</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+
+      <div class="nav-icons">
+        <a href="#" title="Search"><i class="fas fa-search"></i></a>
+        <a href="#" title="Wishlist"><i class="far fa-heart"></i></a>
+        <a href="#" title="Cart" style="position:relative;">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge">3</span>
+        </a>
+        <div class="nav-toggle" id="nav-toggle" role="button" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ══ HERO ══ -->
+  <section class="hero">
+    <div class="hero-content">
+      <span class="section-label">New Season 2025</span>
+      <h1>Style That<br /><em>Speaks</em><br />Volumes</h1>
+      <p class="hero-desc">Discover carefully curated pieces that blend timeless elegance with contemporary flair. Crafted for those who appreciate quality.</p>
+      <div class="hero-cta">
+        <a href="shop.html" class="btn btn-primary">
+          <i class="fas fa-arrow-right"></i> Shop Now
+        </a>
+        <a href="product.html" class="btn btn-outline">New Arrivals</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-item">
+          <span class="stat-num">2.4k+</span>
+          <span class="stat-label">Products</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">98%</span>
+          <span class="stat-label">Satisfaction</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">50+</span>
+          <span class="stat-label">Brands</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <!-- Hero image: tall fashion editorial photo -->
+      <img
+        src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&q=80"
+        alt="Fashion model in elegant outfit"
+        class="hero-img"
+      />
+      <div class="hero-visual-overlay"></div>
+      <div class="hero-badge">
+        <span class="badge-num">35%</span>
+        <span class="badge-text">Off Summer<br>Collection</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ CATEGORIES ══ -->
+  <section class="categories">
+    <div class="container">
+      <div class="categories-header">
+        <span class="section-label">Browse by Category</span>
+        <h2>Shop the Collection</h2>
+        <div class="divider center"></div>
+      </div>
+      <div class="categories-grid">
+
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&q=80" alt="Women's Fashion" />
+          <div class="cat-overlay">
+            <span class="cat-count">142 items</span>
+            <span class="cat-name">Women</span>
+          </div>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600&q=80" alt="Men's Fashion" />
+          <div class="cat-overlay">
+            <span class="cat-count">98 items</span>
+            <span class="cat-name">Men</span>
+          </div>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=80" alt="Accessories" />
+          <div class="cat-overlay">
+            <span class="cat-count">76 items</span>
+            <span class="cat-name">Accessories</span>
+          </div>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+
+        <div class="cat-card">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80" alt="Footwear" />
+          <div class="cat-overlay">
+            <span class="cat-count">54 items</span>
+            <span class="cat-name">Footwear</span>
+          </div>
+          <div class="cat-arrow"><i class="fas fa-arrow-right"></i></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FEATURED PRODUCTS ══ -->
+  <section class="featured">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-header-text">
+          <span class="section-label">Handpicked for you</span>
+          <h2>Featured Products</h2>
+          <div class="divider"></div>
+        </div>
+        <a href="shop.html" class="btn btn-outline">View All <i class="fas fa-arrow-right"></i></a>
+      </div>
+
+      <div class="products-grid">
+
+        <!-- Product 1 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-new">New</span>
+            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80" alt="Linen Blazer" />
+            <div class="product-actions">
+              <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+              <button class="action-btn add-cart">Add to Cart</button>
+              <a href="product.html" class="action-btn" title="Quick View"><i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-brand">Atelier Blanc</p>
+            <a href="product.html"><h3 class="product-name">Relaxed Linen Blazer</h3></a>
+            <div class="product-pricing">
+              <span class="price-current">$189.00</span>
+            </div>
+            <div class="product-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+              <span>(48)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-sale">−30%</span>
+            <img src="https://images.unsplash.com/photo-1543087903-1ac2ec7aa8c5?w=600&q=80" alt="Silk Dress" />
+            <div class="product-actions">
+              <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+              <button class="action-btn add-cart">Add to Cart</button>
+              <a href="product.html" class="action-btn" title="Quick View"><i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-brand">Maison Éclat</p>
+            <a href="product.html"><h3 class="product-name">Satin Slip Dress</h3></a>
+            <div class="product-pricing">
+              <span class="price-current">$134.00</span>
+              <span class="price-original">$192.00</span>
+              <span class="price-discount">−30%</span>
+            </div>
+            <div class="product-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(112)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <span class="product-badge badge-best">Best Seller</span>
+            <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&q=80" alt="Cashmere Sweater" />
+            <div class="product-actions">
+              <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+              <button class="action-btn add-cart">Add to Cart</button>
+              <a href="product.html" class="action-btn" title="Quick View"><i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-brand">Nordvik</p>
+            <a href="product.html"><h3 class="product-name">Pure Cashmere Sweater</h3></a>
+            <div class="product-pricing">
+              <span class="price-current">$245.00</span>
+            </div>
+            <div class="product-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+              <span>(203)</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80" alt="Leather Bag" />
+            <div class="product-actions">
+              <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+              <button class="action-btn add-cart">Add to Cart</button>
+              <a href="product.html" class="action-btn" title="Quick View"><i class="fas fa-eye"></i></a>
+            </div>
+          </div>
+          <div class="product-info">
+            <p class="product-brand">Porto Leatherworks</p>
+            <a href="product.html"><h3 class="product-name">Structured Tote Bag</h3></a>
+            <div class="product-pricing">
+              <span class="price-current">$310.00</span>
+            </div>
+            <div class="product-stars">
+              <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i>
+              <span>(67)</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ PROMO BANNER ══ -->
+  <section class="promo-banner">
+    <div class="container">
+      <div class="promo-inner">
+        <span class="section-label" style="display:block;text-align:center;margin-bottom:1rem;">Limited Time Offer</span>
+        <h2>Summer Sale — Up to 50% Off</h2>
+        <p>Our biggest sale of the year. Limited stock on select items.</p>
+        <div class="promo-timer" id="promo-timer">
+          <div class="timer-unit">
+            <span class="timer-num" id="days">02</span>
+            <span class="timer-label">Days</span>
+          </div>
+          <div class="timer-unit">
+            <span class="timer-num" id="hours">14</span>
+            <span class="timer-label">Hours</span>
+          </div>
+          <div class="timer-unit">
+            <span class="timer-num" id="mins">38</span>
+            <span class="timer-label">Mins</span>
+          </div>
+          <div class="timer-unit">
+            <span class="timer-num" id="secs">00</span>
+            <span class="timer-label">Secs</span>
+          </div>
+        </div>
+        <a href="shop.html" class="btn btn-gold">Shop the Sale <i class="fas fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ TESTIMONIALS ══ -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="testimonials-header">
+        <span class="section-label">What Our Customers Say</span>
+        <h2>Loved by Thousands</h2>
+        <div class="divider center"></div>
+      </div>
+      <div class="testimonials-grid">
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">The quality exceeded my expectations entirely. The cashmere sweater I ordered feels incredibly luxurious — worth every penny.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">S</div>
+            <div>
+              <p class="author-name" style="color:var(--black);margin-bottom:0;">Sophia M.</p>
+              <p class="author-title">Verified Buyer · New York</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+          </div>
+          <p class="testimonial-text">Fast shipping, beautiful packaging, and the blazer fit perfectly. I've never received so many compliments on a single piece of clothing.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">J</div>
+            <div>
+              <p class="author-name" style="color:var(--black);margin-bottom:0;">James K.</p>
+              <p class="author-title">Verified Buyer · London</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i>
+          </div>
+          <p class="testimonial-text">LUXE has completely transformed my wardrobe. The curation is impeccable and their customer service team is incredibly responsive.</p>
+          <div class="testimonial-author">
+            <div class="author-avatar">A</div>
+            <div>
+              <p class="author-name" style="color:var(--black);margin-bottom:0;">Amara O.</p>
+              <p class="author-title">Verified Buyer · Paris</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ NEWSLETTER ══ -->
+  <section class="newsletter">
+    <div class="container">
+      <span class="section-label" style="display:block;text-align:center;">Stay in the Know</span>
+      <h2>Join the LUXE Circle</h2>
+      <p>Subscribe for exclusive offers, early access to new collections, and style inspiration delivered to your inbox.</p>
+      <form class="newsletter-form" onsubmit="return false;">
+        <input type="email" placeholder="Your email address" required />
+        <button type="submit">Subscribe <i class="fas fa-arrow-right"></i></button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+
+        <div class="footer-brand">
+          <span class="brand">LUXE</span>
+          <p>Curated fashion and lifestyle pieces for those who believe quality is never an accident.</p>
+          <div class="footer-social">
+            <a href="#" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon" title="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" class="social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h5>Shop</h5>
+          <ul>
+            <li><a href="shop.html">All Products</a></li>
+            <li><a href="shop.html">New Arrivals</a></li>
+            <li><a href="shop.html">Sale</a></li>
+            <li><a href="shop.html">Women</a></li>
+            <li><a href="shop.html">Men</a></li>
+            <li><a href="shop.html">Accessories</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Help</h5>
+          <ul>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="#">Shipping Policy</a></li>
+            <li><a href="#">Returns & Exchanges</a></li>
+            <li><a href="#">Size Guide</a></li>
+            <li><a href="#">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h5>Company</h5>
+          <ul>
+            <li><a href="#">About LUXE</a></li>
+            <li><a href="#">Sustainability</a></li>
+            <li><a href="#">Press</a></li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="footer-bottom">
+        <p>© 2025 LUXE Curated Collection. All rights reserved.</p>
+        <div class="footer-payments">
+          <span class="payment-icon">Visa</span>
+          <span class="payment-icon">Mastercard</span>
+          <span class="payment-icon">Amex</span>
+          <span class="payment-icon">PayPal</span>
+          <span class="payment-icon">Apple Pay</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Header scroll effect
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', window.scrollY > 40);
+    });
+
+    // Mobile nav toggle
+    const toggle = document.getElementById('nav-toggle');
+    const navLinks = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+    // Countdown timer
+    const end = new Date(Date.now() + (2*24 + 14) * 3600000 + 38*60000);
+    function updateTimer() {
+      const now = Date.now();
+      const diff = Math.max(0, end - now);
+      const d = Math.floor(diff / 86400000);
+      const h = Math.floor((diff % 86400000) / 3600000);
+      const m = Math.floor((diff % 3600000) / 60000);
+      const s = Math.floor((diff % 60000) / 1000);
+      document.getElementById('days').textContent  = String(d).padStart(2,'0');
+      document.getElementById('hours').textContent = String(h).padStart(2,'0');
+      document.getElementById('mins').textContent  = String(m).padStart(2,'0');
+      document.getElementById('secs').textContent  = String(s).padStart(2,'0');
+    }
+    setInterval(updateTimer, 1000);
+    updateTimer();
+  </script>
+
+</body>
+</html>

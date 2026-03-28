@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — LUXE Curated Collection</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement">
+    Free shipping on orders over <span>$150</span> &nbsp;·&nbsp; Use code <span>LUXE20</span> for 20% off your first order
+  </div>
+
+  <!-- ══ HEADER ══ -->
+  <header id="site-header">
+    <nav>
+      <a href="index.html" class="nav-logo">
+        <span class="brand">LUXE</span>
+        <span class="tagline">Curated Collection</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html" class="active">Shop</a></li>
+        <li><a href="product.html">New Arrivals</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <a href="#" title="Search"><i class="fas fa-search"></i></a>
+        <a href="#" title="Wishlist"><i class="far fa-heart"></i></a>
+        <a href="#" title="Cart" style="position:relative;">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge">3</span>
+        </a>
+        <div class="nav-toggle" id="nav-toggle" role="button" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ══ PAGE HERO ══ -->
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">◆</span>
+        <span>Shop</span>
+      </nav>
+      <h1>The Collection</h1>
+      <p>Timeless pieces, thoughtfully curated for every occasion and season.</p>
+    </div>
+  </section>
+
+  <!-- ══ SHOP LAYOUT ══ -->
+  <div class="container">
+    <div class="shop-layout">
+
+      <!-- ── Sidebar ── -->
+      <aside class="shop-sidebar">
+
+        <div class="sidebar-widget">
+          <p class="sidebar-title">Categories</p>
+          <ul class="filter-list">
+            <li class="active"><span>All Products</span><span class="count">370</span></li>
+            <li><span>Women</span><span class="count">142</span></li>
+            <li><span>Men</span><span class="count">98</span></li>
+            <li><span>Accessories</span><span class="count">76</span></li>
+            <li><span>Footwear</span><span class="count">54</span></li>
+          </ul>
+        </div>
+
+        <div class="sidebar-widget">
+          <p class="sidebar-title">Price Range</p>
+          <div class="price-range-wrap">
+            <input type="range" class="price-range" min="0" max="1000" value="650" id="price-range" />
+            <div class="price-labels">
+              <span>$0</span>
+              <span id="price-val">Up to $650</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <p class="sidebar-title">Color</p>
+          <div class="color-swatches">
+            <span class="swatch active" style="background:#2a2825;" title="Charcoal"></span>
+            <span class="swatch" style="background:#c9a84c;" title="Gold"></span>
+            <span class="swatch" style="background:#f5f0e8;" title="Cream" border: 1px solid #ddd;"></span>
+            <span class="swatch" style="background:#b85c3a;" title="Terracotta"></span>
+            <span class="swatch" style="background:#6b8f71;" title="Sage"></span>
+            <span class="swatch" style="background:#4a6fa5;" title="Navy"></span>
+            <span class="swatch" style="background:#c9b8a8;" title="Blush"></span>
+          </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <p class="sidebar-title">Size</p>
+          <div class="size-grid">
+            <button class="size-btn">XS</button>
+            <button class="size-btn active">S</button>
+            <button class="size-btn">M</button>
+            <button class="size-btn">L</button>
+            <button class="size-btn">XL</button>
+            <button class="size-btn unavailable">XXL</button>
+          </div>
+        </div>
+
+        <div class="sidebar-widget">
+          <p class="sidebar-title">Collections</p>
+          <ul class="filter-list">
+            <li><span>Summer '25</span><span class="count">88</span></li>
+            <li><span>Resort Wear</span><span class="count">45</span></li>
+            <li><span>Essentials</span><span class="count">130</span></li>
+            <li><span>Limited Edition</span><span class="count">22</span></li>
+          </ul>
+        </div>
+
+        <div style="margin-top: 0.5rem;">
+          <button class="btn btn-outline" style="width:100%; justify-content:center;">
+            <i class="fas fa-sliders-h"></i> Apply Filters
+          </button>
+        </div>
+
+      </aside>
+
+      <!-- ── Product Grid ── -->
+      <div class="shop-main">
+
+        <div class="shop-toolbar">
+          <p class="results-count">Showing <strong>24</strong> of <strong>370</strong> products</p>
+          <div class="toolbar-right">
+            <select class="sort-select">
+              <option>Sort: Featured</option>
+              <option>Price: Low to High</option>
+              <option>Price: High to Low</option>
+              <option>Newest First</option>
+              <option>Best Sellers</option>
+            </select>
+            <div class="view-toggle">
+              <button class="view-btn active" title="Grid view"><i class="fas fa-th"></i></button>
+              <button class="view-btn" title="List view"><i class="fas fa-list"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <div class="shop-grid">
+
+          <!-- Product 1 -->
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-badge badge-new">New</span>
+              <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80" alt="Linen Blazer" />
+              <div class="product-actions">
+                <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+                <button class="action-btn add-cart">Add to Cart</button>
+                <a href="product.html" class="action-btn" title="View"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Atelier Blanc</p>
+              <a href="product.html"><h3 class="product-name">Relaxed Linen Blazer</h3></a>
+              <div class="product-pricing"><span class="price-current">$189.00</span></div>
+              <div class="product-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(48)</span></div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-badge badge-sale">−30%</span>
+              <img src="https://images.unsplash.com/photo-1543087903-1ac2ec7aa8c5?w=600&q=80" alt="Satin Dress" />
+              <div class="product-actions">
+                <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+                <button class="action-btn add-cart">Add to Cart</button>
+                <a href="product.html" class="action-btn" title="View"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Maison Éclat</p>
+              <a href="product.html"><h3 class="product-name">Satin Slip Dress</h3></a>
+              <div class="product-pricing"><span class="price-current">$134.00</span><span class="price-original">$192.00</span><span class="price-discount">−30%</span></div>
+              <div class="product-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(112)</span></div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-badge badge-best">Best Seller</span>
+              <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=600&q=80" alt="Cashmere Sweater" />
+              <div class="product-actions">
+                <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+                <button class="action-btn add-cart">Add to Cart</button>
+                <a href="product.html" class="action-btn" title="View"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Nordvik</p>
+              <a href="product.html"><h3 class="product-name">Pure Cashmere Sweater</h3></a>
+              <div class="product-pricing"><span class="price-current">$245.00</span></div>
+              <div class="product-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(203)</span></div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80" alt="Leather Tote" />
+              <div class="product-actions">
+                <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+                <button class="action-btn add-cart">Add to Cart</button>
+                <a href="product.html" class="action-btn" title="View"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Porto Leatherworks</p>
+              <a href="product.html"><h3 class="product-name">Structured Tote Bag</h3></a>
+              <div class="product-pricing"><span class="price-current">$310.00</span></div>
+              <div class="product-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><span>(67)</span></div>
+            </div>
+          </article>
+
+          <!-- Product 5 -->
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-badge badge-new">New</span>
+              <img src="https://images.unsplash.com/photo-1516762689617-e1cffcef479d?w=600&q=80" alt="Trench Coat" />
+              <div class="product-actions">
+                <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+                <button class="action-btn add-cart">Add to Cart</button>
+                <a href="product.html" class="action-btn" title="View"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Atelier Blanc</p>
+              <a href="product.html"><h3 class="product-name">Classic Trench Coat</h3></a>
+              <div class="product-pricing"><span class="price-current">$420.00</span></div>
+              <div class="product-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(89)</span></div>
+            </div>
+          </article>
+
+          <!-- Product 6 -->
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-badge badge-sale">−25%</span>
+              <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600&q=80" alt="Sneakers" />
+              <div class="product-actions">
+                <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+                <button class="action-btn add-cart">Add to Cart</button>
+                <a href="product.html" class="action-btn" title="View"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Sole Studio</p>
+              <a href="product.html"><h3 class="product-name">Minimal White Sneakers</h3></a>
+              <div class="product-pricing"><span class="price-current">$112.00</span><span class="price-original">$150.00</span><span class="price-discount">−25%</span></div>
+              <div class="product-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(178)</span></div>
+            </div>
+          </article>
+
+          <!-- Product 7 -->
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=80" alt="Crossbody Bag" />
+              <div class="product-actions">
+                <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+                <button class="action-btn add-cart">Add to Cart</button>
+                <a href="product.html" class="action-btn" title="View"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Porto Leatherworks</p>
+              <a href="product.html"><h3 class="product-name">Mini Crossbody Bag</h3></a>
+              <div class="product-pricing"><span class="price-current">$198.00</span></div>
+              <div class="product-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(55)</span></div>
+            </div>
+          </article>
+
+          <!-- Product 8 -->
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <span class="product-badge badge-best">Best Seller</span>
+              <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?w=600&q=80" alt="Suit" />
+              <div class="product-actions">
+                <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+                <button class="action-btn add-cart">Add to Cart</button>
+                <a href="product.html" class="action-btn" title="View"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Bespoke &amp; Co.</p>
+              <a href="product.html"><h3 class="product-name">Slim-Fit Wool Suit</h3></a>
+              <div class="product-pricing"><span class="price-current">$580.00</span></div>
+              <div class="product-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(94)</span></div>
+            </div>
+          </article>
+
+          <!-- Product 9 -->
+          <article class="product-card">
+            <div class="product-img-wrap">
+              <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=600&q=80" alt="Summer Dress" />
+              <div class="product-actions">
+                <button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button>
+                <button class="action-btn add-cart">Add to Cart</button>
+                <a href="product.html" class="action-btn" title="View"><i class="fas fa-eye"></i></a>
+              </div>
+            </div>
+            <div class="product-info">
+              <p class="product-brand">Maison Éclat</p>
+              <a href="product.html"><h3 class="product-name">Floral Midi Dress</h3></a>
+              <div class="product-pricing"><span class="price-current">$165.00</span></div>
+              <div class="product-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><span>(41)</span></div>
+            </div>
+          </article>
+
+        </div><!-- end shop-grid -->
+
+        <!-- Pagination -->
+        <div class="pagination">
+          <button class="page-btn"><i class="fas fa-chevron-left"></i></button>
+          <button class="page-btn active">1</button>
+          <button class="page-btn">2</button>
+          <button class="page-btn">3</button>
+          <button class="page-btn">4</button>
+          <button class="page-btn">5</button>
+          <button class="page-btn"><i class="fas fa-chevron-right"></i></button>
+        </div>
+
+      </div><!-- end shop-main -->
+    </div><!-- end shop-layout -->
+  </div>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand">LUXE</span>
+          <p>Curated fashion and lifestyle pieces for those who believe quality is never an accident.</p>
+          <div class="footer-social">
+            <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+          </div>
+        </div>
+        <div class="footer-col"><h5>Shop</h5><ul><li><a href="shop.html">All Products</a></li><li><a href="shop.html">New Arrivals</a></li><li><a href="shop.html">Sale</a></li><li><a href="shop.html">Women</a></li><li><a href="shop.html">Men</a></li></ul></div>
+        <div class="footer-col"><h5>Help</h5><ul><li><a href="contact.html">Contact Us</a></li><li><a href="#">Shipping Policy</a></li><li><a href="#">Returns</a></li><li><a href="#">Size Guide</a></li><li><a href="#">FAQ</a></li></ul></div>
+        <div class="footer-col"><h5>Company</h5><ul><li><a href="#">About LUXE</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Press</a></li><li><a href="#">Careers</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 LUXE Curated Collection. All rights reserved.</p>
+        <div class="footer-payments"><span class="payment-icon">Visa</span><span class="payment-icon">Mastercard</span><span class="payment-icon">Amex</span><span class="payment-icon">PayPal</span></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 40); });
+
+    const toggle = document.getElementById('nav-toggle');
+    const navLinks = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+    // Price range
+    const range = document.getElementById('price-range');
+    const priceVal = document.getElementById('price-val');
+    if (range) range.addEventListener('input', () => { priceVal.textContent = `Up to $${range.value}`; });
+
+    // Size buttons
+    document.querySelectorAll('.size-btn:not(.unavailable)').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+
+    // Color swatches
+    document.querySelectorAll('.swatch').forEach(s => {
+      s.addEventListener('click', () => {
+        document.querySelectorAll('.swatch').forEach(x => x.classList.remove('active'));
+        s.classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>

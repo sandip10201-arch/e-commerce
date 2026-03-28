@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us — LUXE</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement">
+    Free shipping on orders over <span>$150</span> &nbsp;·&nbsp; Use code <span>LUXE20</span> for 20% off your first order
+  </div>
+
+  <!-- ══ HEADER ══ -->
+  <header id="site-header">
+    <nav>
+      <a href="index.html" class="nav-logo">
+        <span class="brand">LUXE</span>
+        <span class="tagline">Curated Collection</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="product.html">New Arrivals</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <a href="#" title="Search"><i class="fas fa-search"></i></a>
+        <a href="#" title="Wishlist"><i class="far fa-heart"></i></a>
+        <a href="#" title="Cart" style="position:relative;">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge">3</span>
+        </a>
+        <div class="nav-toggle" id="nav-toggle" role="button" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ══ PAGE HERO ══ -->
+  <section class="page-hero">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="breadcrumb">
+        <a href="index.html">Home</a>
+        <span class="sep">◆</span>
+        <span>Contact</span>
+      </nav>
+      <h1>Get in Touch</h1>
+      <p>We're here to help with orders, styling advice, or anything else — typically responding within one business day.</p>
+    </div>
+  </section>
+
+  <!-- ══ CONTACT SECTION ══ -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+
+        <!-- ── Contact Info ── -->
+        <div class="contact-info">
+          <span class="section-label">Our Details</span>
+          <h2 style="margin-bottom:0.5rem;">We'd Love to<br /><em style="font-style:italic;color:var(--gold);">Hear from You</em></h2>
+          <div class="divider"></div>
+          <p style="margin-bottom:2.5rem;">Whether you have a question about a product, need help with an order, or simply want to share your LUXE experience, our team is ready to assist.</p>
+
+          <div class="contact-info-block">
+            <div class="contact-icon-wrap"><i class="fas fa-map-marker-alt"></i></div>
+            <div>
+              <h4>Our Flagship Store</h4>
+              <p>14 Rue du Faubourg<br />Saint-Honoré, Paris 75008<br />France</p>
+            </div>
+          </div>
+
+          <div class="contact-info-block">
+            <div class="contact-icon-wrap"><i class="fas fa-phone"></i></div>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:+33142659800">+33 1 42 65 98 00</a><br /><span style="font-size:0.78rem; color:var(--muted);">Mon–Fri, 9 AM – 6 PM CET</span></p>
+            </div>
+          </div>
+
+          <div class="contact-info-block">
+            <div class="contact-icon-wrap"><i class="fas fa-envelope"></i></div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:hello@luxecurated.com">hello@luxecurated.com</a><br /><a href="mailto:orders@luxecurated.com">orders@luxecurated.com</a></p>
+            </div>
+          </div>
+
+          <div class="contact-info-block">
+            <div class="contact-icon-wrap"><i class="fas fa-clock"></i></div>
+            <div>
+              <h4>Store Hours</h4>
+              <div class="store-hours">
+                <table>
+                  <tr><td>Monday – Friday</td><td>10:00 – 19:00</td></tr>
+                  <tr><td>Saturday</td><td>10:00 – 18:00</td></tr>
+                  <tr><td>Sunday</td><td>12:00 – 17:00</td></tr>
+                  <tr><td style="color:var(--muted);">Public Holidays</td><td style="color:var(--muted);">Closed</td></tr>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <!-- Social links -->
+          <div style="margin-top: 2rem;">
+            <p class="sidebar-title" style="font-size:0.68rem;letter-spacing:0.22em;text-transform:uppercase;font-weight:600;color:var(--black);margin-bottom:1rem;">Follow LUXE</p>
+            <div class="footer-social">
+              <a href="#" class="social-icon" title="Instagram"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-icon" title="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+              <a href="#" class="social-icon" title="Twitter"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-icon" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ── Contact Form ── -->
+        <div class="contact-form-wrap">
+          <div style="padding: 3rem; background: var(--cream);">
+            <span class="section-label">Send a Message</span>
+            <h3 style="font-weight:300; margin-bottom: 0.5rem;">How Can We Help?</h3>
+            <div class="divider"></div>
+            <p style="margin-bottom:2.5rem; font-size:0.9rem;">Fill out the form and a member of our team will be in touch shortly.</p>
+
+            <form class="contact-form" id="contact-form" onsubmit="handleSubmit(event)">
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first-name">First Name <span class="required">*</span></label>
+                  <input type="text" id="first-name" class="form-control" placeholder="Sophie" required />
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last Name <span class="required">*</span></label>
+                  <input type="text" id="last-name" class="form-control" placeholder="Moreau" required />
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email Address <span class="required">*</span></label>
+                  <input type="email" id="email" class="form-control" placeholder="sophie@example.com" required />
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input type="tel" id="phone" class="form-control" placeholder="+1 212 000 0000" />
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject <span class="required">*</span></label>
+                <select id="subject" class="form-control" required>
+                  <option value="" disabled selected>Select a topic…</option>
+                  <option value="order">Order Enquiry</option>
+                  <option value="return">Return or Exchange</option>
+                  <option value="product">Product Question</option>
+                  <option value="styling">Styling Advice</option>
+                  <option value="wholesale">Wholesale / Press</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="order-number">Order Number <span style="color:var(--muted);font-weight:400;">(if applicable)</span></label>
+                <input type="text" id="order-number" class="form-control" placeholder="LX-2025-0000" />
+              </div>
+
+              <div class="form-group">
+                <label for="message">Your Message <span class="required">*</span></label>
+                <textarea id="message" class="form-control" placeholder="Please describe how we can assist you…" required></textarea>
+              </div>
+
+              <div class="form-group" style="display:flex; align-items:flex-start; gap:0.75rem; margin-bottom:1.5rem;">
+                <input type="checkbox" id="newsletter-opt" style="margin-top:3px; accent-color:var(--gold); cursor:pointer;" />
+                <label for="newsletter-opt" style="font-size:0.82rem; letter-spacing:0; text-transform:none; font-weight:400; color:var(--mid); cursor:pointer;">
+                  Subscribe to our newsletter for style inspiration and exclusive early access.
+                </label>
+              </div>
+
+              <div class="form-submit">
+                <button type="submit" class="btn btn-primary" style="width:100%; justify-content:center; padding:1rem 2rem; font-size:0.8rem;">
+                  <i class="fas fa-paper-plane"></i> Send Message
+                </button>
+              </div>
+
+              <p class="form-note">
+                <i class="fas fa-lock" style="color:var(--gold); margin-right:4px;"></i>
+                Your information is kept private and never shared with third parties. By submitting this form, you agree to our <a href="#" style="color:var(--gold);">Privacy Policy</a>.
+              </p>
+
+            </form>
+
+            <!-- Success message (hidden by default) -->
+            <div id="form-success" style="display:none; text-align:center; padding: 3rem 2rem;">
+              <div style="width:64px; height:64px; background:rgba(201,168,76,0.15); border:1px solid rgba(201,168,76,0.35); border-radius:50%; display:flex; align-items:center; justify-content:center; margin:0 auto 1.5rem; font-size:1.6rem; color:var(--gold);">
+                <i class="fas fa-check"></i>
+              </div>
+              <h3 style="font-weight:300; margin-bottom:0.8rem;">Message Received</h3>
+              <p>Thank you for reaching out! A member of our team will respond within one business day.</p>
+              <button onclick="resetForm()" class="btn btn-outline" style="margin-top:2rem;">Send Another Message</button>
+            </div>
+
+          </div>
+        </div>
+
+      </div><!-- end contact-grid -->
+    </div>
+  </section>
+
+  <!-- ══ MAP PLACEHOLDER ══ -->
+  <div class="map-section">
+    <div class="map-placeholder">
+      <i class="fas fa-map-pin"></i>
+      <p>14 Rue du Faubourg Saint-Honoré, Paris</p>
+      <a href="https://maps.google.com" target="_blank" class="btn btn-outline" style="font-size:0.72rem;">
+        <i class="fas fa-external-link-alt"></i> Open in Google Maps
+      </a>
+    </div>
+  </div>
+
+  <!-- ══ FAQ STRIP ══ -->
+  <section style="padding:5rem 0; background:var(--cream);">
+    <div class="container">
+      <div style="text-align:center; margin-bottom:3rem;">
+        <span class="section-label">Common Questions</span>
+        <h2>Quick Answers</h2>
+        <div class="divider center"></div>
+      </div>
+      <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(280px, 1fr)); gap:2rem; max-width:960px; margin:0 auto;">
+
+        <div style="padding:2rem; background:var(--white);">
+          <h4 style="font-family:var(--font-body); font-size:0.88rem; font-weight:600; margin-bottom:0.7rem; color:var(--black);">How long does shipping take?</h4>
+          <p style="font-size:0.85rem;">Standard shipping takes 3–5 business days. Express (1–2 days) is available at checkout for an additional fee.</p>
+        </div>
+
+        <div style="padding:2rem; background:var(--white);">
+          <h4 style="font-family:var(--font-body); font-size:0.88rem; font-weight:600; margin-bottom:0.7rem; color:var(--black);">What is your returns policy?</h4>
+          <p style="font-size:0.85rem;">We accept free returns within 30 days of delivery. Items must be unworn and in original packaging with a prepaid label.</p>
+        </div>
+
+        <div style="padding:2rem; background:var(--white);">
+          <h4 style="font-family:var(--font-body); font-size:0.88rem; font-weight:600; margin-bottom:0.7rem; color:var(--black);">Do you ship internationally?</h4>
+          <p style="font-size:0.85rem;">Yes! We ship to over 80 countries. International rates and timelines are calculated at checkout based on destination.</p>
+        </div>
+
+        <div style="padding:2rem; background:var(--white);">
+          <h4 style="font-family:var(--font-body); font-size:0.88rem; font-weight:600; margin-bottom:0.7rem; color:var(--black);">Can I change or cancel my order?</h4>
+          <p style="font-size:0.85rem;">Orders can be modified or cancelled within 1 hour of placement. After that, please contact us and we'll do our best to assist.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><span class="brand">LUXE</span><p>Curated fashion and lifestyle pieces for those who believe quality is never an accident.</p><div class="footer-social"><a href="#" class="social-icon"><i class="fab fa-instagram"></i></a><a href="#" class="social-icon"><i class="fab fa-pinterest-p"></i></a><a href="#" class="social-icon"><i class="fab fa-twitter"></i></a><a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a></div></div>
+        <div class="footer-col"><h5>Shop</h5><ul><li><a href="shop.html">All Products</a></li><li><a href="shop.html">New Arrivals</a></li><li><a href="shop.html">Sale</a></li><li><a href="shop.html">Women</a></li><li><a href="shop.html">Men</a></li></ul></div>
+        <div class="footer-col"><h5>Help</h5><ul><li><a href="contact.html">Contact Us</a></li><li><a href="#">Shipping Policy</a></li><li><a href="#">Returns</a></li><li><a href="#">Size Guide</a></li><li><a href="#">FAQ</a></li></ul></div>
+        <div class="footer-col"><h5>Company</h5><ul><li><a href="#">About LUXE</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Press</a></li><li><a href="#">Careers</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 LUXE Curated Collection. All rights reserved.</p>
+        <div class="footer-payments"><span class="payment-icon">Visa</span><span class="payment-icon">Mastercard</span><span class="payment-icon">Amex</span><span class="payment-icon">PayPal</span><span class="payment-icon">Apple Pay</span></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 40); });
+    const toggle = document.getElementById('nav-toggle');
+    const navLinks = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+    function handleSubmit(e) {
+      e.preventDefault();
+      document.getElementById('contact-form').style.display = 'none';
+      document.getElementById('form-success').style.display = 'block';
+    }
+
+    function resetForm() {
+      document.getElementById('contact-form').reset();
+      document.getElementById('contact-form').style.display = 'block';
+      document.getElementById('form-success').style.display = 'none';
+    }
+  </script>
+</body>
+</html>

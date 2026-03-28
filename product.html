@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pure Cashmere Sweater — LUXE</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+<body>
+
+  <!-- Announcement Bar -->
+  <div class="announcement">
+    Free shipping on orders over <span>$150</span> &nbsp;·&nbsp; Use code <span>LUXE20</span> for 20% off your first order
+  </div>
+
+  <!-- ══ HEADER ══ -->
+  <header id="site-header">
+    <nav>
+      <a href="index.html" class="nav-logo">
+        <span class="brand">LUXE</span>
+        <span class="tagline">Curated Collection</span>
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="shop.html">Shop</a></li>
+        <li><a href="product.html" class="active">New Arrivals</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-icons">
+        <a href="#" title="Search"><i class="fas fa-search"></i></a>
+        <a href="#" title="Wishlist"><i class="far fa-heart"></i></a>
+        <a href="#" title="Cart" style="position:relative;">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-badge">3</span>
+        </a>
+        <div class="nav-toggle" id="nav-toggle" role="button" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ══ PRODUCT DETAIL ══ -->
+  <main class="product-detail">
+    <div class="container">
+
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb" style="justify-content:flex-start; margin-bottom: 2.5rem;">
+        <a href="index.html">Home</a>
+        <span class="sep">◆</span>
+        <a href="shop.html">Shop</a>
+        <span class="sep">◆</span>
+        <span>Pure Cashmere Sweater</span>
+      </nav>
+
+      <div class="product-detail-grid">
+
+        <!-- Gallery -->
+        <div class="product-gallery">
+          <div class="main-image" id="main-image">
+            <img
+              src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=900&q=85"
+              alt="Pure Cashmere Sweater — Main View"
+              id="main-img"
+            />
+            <div class="image-zoom-hint"><i class="fas fa-search-plus"></i> Hover to zoom</div>
+          </div>
+          <div class="thumbnail-strip">
+            <div class="thumb active" onclick="changeImg(this, 'https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=900&q=85')">
+              <img src="https://images.unsplash.com/photo-1594938298603-c8148c4dae35?w=200&q=70" alt="View 1" />
+            </div>
+            <div class="thumb" onclick="changeImg(this, 'https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=900&q=85')">
+              <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=200&q=70" alt="View 2" />
+            </div>
+            <div class="thumb" onclick="changeImg(this, 'https://images.unsplash.com/photo-1516762689617-e1cffcef479d?w=900&q=85')">
+              <img src="https://images.unsplash.com/photo-1516762689617-e1cffcef479d?w=200&q=70" alt="View 3" />
+            </div>
+            <div class="thumb" onclick="changeImg(this, 'https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900&q=85')">
+              <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=200&q=70" alt="View 4" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Info Panel -->
+        <div class="product-detail-info">
+          <p class="product-detail-brand">Nordvik — Premium Knitwear</p>
+          <h1 class="product-detail-name">Pure Cashmere Sweater</h1>
+
+          <div class="product-detail-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <span>5.0 · 203 Reviews</span>
+            <span style="margin-left:12px;color:var(--gold);font-size:0.75rem;">·</span>
+            <a href="#reviews" style="color:var(--gold);font-size:0.75rem;margin-left:8px;letter-spacing:0.05em;">Read all</a>
+          </div>
+
+          <div class="product-detail-price">
+            <span class="detail-price-main">$245.00</span>
+          </div>
+
+          <p class="product-detail-desc">
+            Crafted from the finest Grade A Mongolian cashmere, this sweater wraps you in cloud-like softness. The relaxed silhouette and ribbed cuffs and hem make it endlessly versatile — equally at home tucked into tailored trousers or worn over a slip dress. Pre-washed for anti-pilling. Available in five seasonal tones.
+          </p>
+
+          <!-- Color option -->
+          <div class="option-group">
+            <p class="option-label">
+              <span>Colour <strong id="selected-color">— Oat Cream</strong></span>
+            </p>
+            <div class="color-swatches">
+              <span class="swatch active" style="background:#f5f0e8;" title="Oat Cream" onclick="selectColor(this, 'Oat Cream')"></span>
+              <span class="swatch" style="background:#2a2825;" title="Charcoal" onclick="selectColor(this, 'Charcoal')"></span>
+              <span class="swatch" style="background:#c9a84c;" title="Honey Gold" onclick="selectColor(this, 'Honey Gold')"></span>
+              <span class="swatch" style="background:#6b8f71;" title="Sage Green" onclick="selectColor(this, 'Sage Green')"></span>
+              <span class="swatch" style="background:#c9b8a8;" title="Dusty Rose" onclick="selectColor(this, 'Dusty Rose')"></span>
+            </div>
+          </div>
+
+          <!-- Size option -->
+          <div class="option-group">
+            <p class="option-label">
+              <span>Size</span>
+              <a href="#">Size Guide <i class="fas fa-external-link-alt" style="font-size:0.6rem;"></i></a>
+            </p>
+            <div class="size-grid">
+              <button class="size-btn">XS</button>
+              <button class="size-btn active">S</button>
+              <button class="size-btn">M</button>
+              <button class="size-btn">L</button>
+              <button class="size-btn">XL</button>
+              <button class="size-btn unavailable" title="Out of stock">XXL</button>
+            </div>
+          </div>
+
+          <!-- Add to Cart -->
+          <div class="add-to-cart-row">
+            <div class="qty-input">
+              <button class="qty-btn" onclick="changeQty(-1)">−</button>
+              <input type="number" class="qty-num" id="qty" value="1" min="1" max="10" readonly />
+              <button class="qty-btn" onclick="changeQty(1)">+</button>
+            </div>
+            <button class="btn btn-primary" style="justify-content:center;" onclick="addToCart()">
+              <i class="fas fa-shopping-bag"></i> Add to Cart
+            </button>
+            <button class="wishlist-btn" title="Save to Wishlist"><i class="far fa-heart"></i></button>
+          </div>
+
+          <div id="cart-msg" style="display:none; background:rgba(201,168,76,0.12); border:1px solid rgba(201,168,76,0.35); padding:0.75rem 1rem; font-size:0.82rem; color:var(--black); margin-top:0.5rem;">
+            <i class="fas fa-check-circle" style="color:var(--gold); margin-right:0.4rem;"></i> Added to your cart!
+          </div>
+
+          <!-- Trust signals -->
+          <div style="display:flex; gap: 1.5rem; margin-top: 1.5rem; padding: 1.2rem; background: var(--cream); flex-wrap: wrap;">
+            <div style="display:flex; align-items:center; gap:0.5rem; font-size:0.78rem;">
+              <i class="fas fa-shipping-fast" style="color:var(--gold);"></i>
+              <span>Free delivery over $150</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:0.5rem; font-size:0.78rem;">
+              <i class="fas fa-undo" style="color:var(--gold);"></i>
+              <span>30-day free returns</span>
+            </div>
+            <div style="display:flex; align-items:center; gap:0.5rem; font-size:0.78rem;">
+              <i class="fas fa-shield-alt" style="color:var(--gold);"></i>
+              <span>2-year quality guarantee</span>
+            </div>
+          </div>
+
+          <!-- Product meta -->
+          <div class="product-meta" style="margin-top:1.5rem;">
+            <p><strong>SKU:</strong> NV-CS-2025-04</p>
+            <p><strong>Category:</strong> Women · Knitwear</p>
+            <p><strong>Material:</strong> 100% Grade A Mongolian Cashmere</p>
+            <p><strong>Care:</strong> Dry clean or hand wash, lay flat to dry</p>
+          </div>
+
+          <!-- Share -->
+          <div style="margin-top: 1.5rem; display:flex; align-items:center; gap:1rem; font-size:0.8rem; color:var(--muted);">
+            <span>Share:</span>
+            <a href="#" style="color:var(--mid); transition:color 0.3s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--mid)'"><i class="fab fa-instagram"></i></a>
+            <a href="#" style="color:var(--mid); transition:color 0.3s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--mid)'"><i class="fab fa-pinterest-p"></i></a>
+            <a href="#" style="color:var(--mid); transition:color 0.3s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--mid)'"><i class="fab fa-twitter"></i></a>
+            <a href="#" style="color:var(--mid); transition:color 0.3s;" onmouseover="this.style.color='var(--gold)'" onmouseout="this.style.color='var(--mid)'"><i class="fas fa-link"></i></a>
+          </div>
+        </div>
+
+      </div><!-- end detail grid -->
+
+      <!-- ── Product Tabs ── -->
+      <div class="product-tabs" id="reviews">
+        <div class="tabs-nav">
+          <button class="tab-btn active" onclick="openTab(this, 'tab-desc')">Description</button>
+          <button class="tab-btn" onclick="openTab(this, 'tab-details')">Details & Care</button>
+          <button class="tab-btn" onclick="openTab(this, 'tab-reviews')">Reviews (203)</button>
+          <button class="tab-btn" onclick="openTab(this, 'tab-shipping')">Shipping & Returns</button>
+        </div>
+
+        <div id="tab-desc" class="tab-content active">
+          <div style="max-width:720px;">
+            <p style="margin-bottom:1.2rem;">The Nordvik Pure Cashmere Sweater is the result of decades of craftsmanship and an uncompromising commitment to the finest natural materials. Each sweater begins as a selection of Grade A cashmere fibres — exceptionally soft, with a micron count below 15 — sourced from herders in Inner Mongolia who maintain sustainable, traditional practices.</p>
+            <p style="margin-bottom:1.2rem;">Our knitting process is carried out in small Italian workshops, where experienced artisans monitor tension and finish by hand. The relaxed silhouette is intentionally generous, designed to drape beautifully without losing its shape over time. Ribbed trims at the neck, cuffs, and hem provide structure while maintaining an elegant, understated profile.</p>
+            <p>Pre-washed to minimise first-wear pilling and soften the hand-feel, the sweater arrives ready to wear. It is the kind of piece you return to every season, that improves with gentle age.</p>
+          </div>
+        </div>
+
+        <div id="tab-details" class="tab-content">
+          <table class="specs-table">
+            <tr><td>Material</td><td>100% Grade A Mongolian Cashmere (micron &lt;15)</td></tr>
+            <tr><td>Origin</td><td>Knitted in Italy, fibres sourced from Mongolia</td></tr>
+            <tr><td>Fit</td><td>Relaxed / Oversized — we recommend your usual size</td></tr>
+            <tr><td>Neckline</td><td>Ribbed crew neck</td></tr>
+            <tr><td>Sleeve</td><td>Long sleeve with ribbed cuffs</td></tr>
+            <tr><td>Hem</td><td>Ribbed, straight cut</td></tr>
+            <tr><td>Wash</td><td>Dry clean recommended, or hand wash cold, lay flat to dry</td></tr>
+            <tr><td>Do not</td><td>Tumble dry, iron on high heat, or bleach</td></tr>
+            <tr><td>Colours</td><td>Oat Cream, Charcoal, Honey Gold, Sage Green, Dusty Rose</td></tr>
+            <tr><td>Sizes</td><td>XS, S, M, L, XL (XXL currently out of stock)</td></tr>
+          </table>
+        </div>
+
+        <div id="tab-reviews" class="tab-content">
+          <div class="testimonials-grid" style="margin-top:0;">
+            <div class="testimonial-card">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text">I own three different cashmere brands and this is far and away the softest. It arrived beautifully packaged and has held its shape after multiple washes.</p>
+              <div class="testimonial-author"><div class="author-avatar">C</div><div><p class="author-name" style="color:var(--black);margin-bottom:0;">Catherine L.</p><p class="author-title">Verified Buyer · Oat Cream, Size S</p></div></div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+              <p class="testimonial-text">Absolute perfection. I sized up as suggested and the drape is incredible. The Honey Gold colour is even more beautiful in person than in the photos.</p>
+              <div class="testimonial-author"><div class="author-avatar">M</div><div><p class="author-name" style="color:var(--black);margin-bottom:0;">Miriam F.</p><p class="author-title">Verified Buyer · Honey Gold, Size M</p></div></div>
+            </div>
+            <div class="testimonial-card">
+              <div class="testimonial-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i></div>
+              <p class="testimonial-text">Excellent quality and well worth the price. Fast delivery and beautiful presentation box. Only took off half a star because the XXL sold out before I could grab one.</p>
+              <div class="testimonial-author"><div class="author-avatar">D</div><div><p class="author-name" style="color:var(--black);margin-bottom:0;">David R.</p><p class="author-title">Verified Buyer · Charcoal, Size XL</p></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div id="tab-shipping" class="tab-content">
+          <div style="max-width:680px; display:grid; gap:1.5rem;">
+            <div>
+              <h4 style="margin-bottom:0.6rem; font-family:var(--font-body); font-size:0.85rem; letter-spacing:0.1em; text-transform:uppercase;">Standard Delivery</h4>
+              <p>Free on all orders over $150. Orders under $150 are charged at $8.50. Delivered within 3–5 business days to most destinations.</p>
+            </div>
+            <div>
+              <h4 style="margin-bottom:0.6rem; font-family:var(--font-body); font-size:0.85rem; letter-spacing:0.1em; text-transform:uppercase;">Express Delivery</h4>
+              <p>$18.00 flat rate. Delivered within 1–2 business days for orders placed before 1 PM EST, Monday–Friday.</p>
+            </div>
+            <div>
+              <h4 style="margin-bottom:0.6rem; font-family:var(--font-body); font-size:0.85rem; letter-spacing:0.1em; text-transform:uppercase;">Returns</h4>
+              <p>We accept free returns within 30 days of delivery. Items must be unworn, unwashed, and in original packaging. Simply use the prepaid return label included in your parcel.</p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- end tabs -->
+
+    </div><!-- end container -->
+  </main>
+
+  <!-- ══ RELATED PRODUCTS ══ -->
+  <section class="featured" style="background:var(--cream);">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-header-text">
+          <span class="section-label">You Might Also Like</span>
+          <h2>Complete the Look</h2>
+        </div>
+        <a href="shop.html" class="btn btn-outline">View All</a>
+      </div>
+      <div class="products-grid">
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600&q=80" alt="Tote" />
+            <div class="product-actions"><button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button><button class="action-btn add-cart">Add to Cart</button></div>
+          </div>
+          <div class="product-info"><p class="product-brand">Porto Leatherworks</p><h3 class="product-name">Structured Tote Bag</h3><div class="product-pricing"><span class="price-current">$310.00</span></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1543087903-1ac2ec7aa8c5?w=600&q=80" alt="Dress" />
+            <div class="product-actions"><button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button><button class="action-btn add-cart">Add to Cart</button></div>
+          </div>
+          <div class="product-info"><p class="product-brand">Maison Éclat</p><h3 class="product-name">Satin Slip Dress</h3><div class="product-pricing"><span class="price-current">$134.00</span><span class="price-original">$192.00</span></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80" alt="Blazer" />
+            <div class="product-actions"><button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button><button class="action-btn add-cart">Add to Cart</button></div>
+          </div>
+          <div class="product-info"><p class="product-brand">Atelier Blanc</p><h3 class="product-name">Relaxed Linen Blazer</h3><div class="product-pricing"><span class="price-current">$189.00</span></div></div>
+        </article>
+        <article class="product-card">
+          <div class="product-img-wrap">
+            <img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&q=80" alt="Bag" />
+            <div class="product-actions"><button class="action-btn" title="Wishlist"><i class="far fa-heart"></i></button><button class="action-btn add-cart">Add to Cart</button></div>
+          </div>
+          <div class="product-info"><p class="product-brand">Porto Leatherworks</p><h3 class="product-name">Mini Crossbody Bag</h3><div class="product-pricing"><span class="price-current">$198.00</span></div></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══ FOOTER ══ -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><span class="brand">LUXE</span><p>Curated fashion and lifestyle pieces for those who believe quality is never an accident.</p><div class="footer-social"><a href="#" class="social-icon"><i class="fab fa-instagram"></i></a><a href="#" class="social-icon"><i class="fab fa-pinterest-p"></i></a><a href="#" class="social-icon"><i class="fab fa-twitter"></i></a></div></div>
+        <div class="footer-col"><h5>Shop</h5><ul><li><a href="shop.html">All Products</a></li><li><a href="shop.html">New Arrivals</a></li><li><a href="shop.html">Sale</a></li></ul></div>
+        <div class="footer-col"><h5>Help</h5><ul><li><a href="contact.html">Contact Us</a></li><li><a href="#">Returns</a></li><li><a href="#">Size Guide</a></li></ul></div>
+        <div class="footer-col"><h5>Company</h5><ul><li><a href="#">About LUXE</a></li><li><a href="#">Sustainability</a></li><li><a href="#">Privacy Policy</a></li></ul></div>
+      </div>
+      <div class="footer-bottom"><p>© 2025 LUXE Curated Collection. All rights reserved.</p><div class="footer-payments"><span class="payment-icon">Visa</span><span class="payment-icon">Mastercard</span><span class="payment-icon">PayPal</span></div></div>
+    </div>
+  </footer>
+
+  <script>
+    const header = document.getElementById('site-header');
+    window.addEventListener('scroll', () => { header.classList.toggle('scrolled', window.scrollY > 40); });
+    const toggle = document.getElementById('nav-toggle');
+    const navLinks = document.getElementById('nav-links');
+    toggle.addEventListener('click', () => navLinks.classList.toggle('open'));
+
+    // Gallery thumbnails
+    function changeImg(thumb, src) {
+      document.querySelectorAll('.thumb').forEach(t => t.classList.remove('active'));
+      thumb.classList.add('active');
+      document.getElementById('main-img').src = src;
+    }
+
+    // Quantity
+    function changeQty(dir) {
+      const el = document.getElementById('qty');
+      el.value = Math.max(1, Math.min(10, parseInt(el.value) + dir));
+    }
+
+    // Add to cart
+    function addToCart() {
+      const msg = document.getElementById('cart-msg');
+      msg.style.display = 'block';
+      setTimeout(() => { msg.style.display = 'none'; }, 3000);
+    }
+
+    // Color selector
+    function selectColor(el, name) {
+      document.querySelectorAll('.swatch').forEach(s => s.classList.remove('active'));
+      el.classList.add('active');
+      document.getElementById('selected-color').textContent = '— ' + name;
+    }
+
+    // Size buttons
+    document.querySelectorAll('.size-btn:not(.unavailable)').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.size-btn').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+      });
+    });
+
+    // Tabs
+    function openTab(btn, id) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+      document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
+      btn.classList.add('active');
+      document.getElementById(id).classList.add('active');
+    }
+  </script>
+</body>
+</html>
